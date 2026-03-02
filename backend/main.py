@@ -16,7 +16,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], # In production, replace "*" with your domain
+    allow_origins=["https://engines-30io.onrender.com/", "http://localhost:3000"], 
     allow_methods=["*"],
     allow_headers=["*"],
 )

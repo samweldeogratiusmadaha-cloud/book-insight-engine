@@ -17,7 +17,7 @@ function App() {
     try {
       setResult("Analyzing...");
       // This sends the PDF to your live Render backend
-      const response = await axios.post('https://book-insight-engine.onrender.com/analyze', formData);
+      const response = await axios.post('https://book-insight-engine.onrender.com/docs', formData);
       setResult(JSON.stringify(response.data, null, 2));
     } catch (error) {
       setResult("Error: Could not connect to the bot. Check the backend logs.");
